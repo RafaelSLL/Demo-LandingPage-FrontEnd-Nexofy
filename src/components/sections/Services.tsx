@@ -1,5 +1,4 @@
 import { services } from "../../utils/services-data"
-import Service from "../cards/Service"
 import Container from "../shared/Container"
 import Paragraph from "../shared/Paragraph"
 import Title from "../shared/Title"

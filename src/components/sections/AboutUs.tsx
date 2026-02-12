@@ -1,4 +1,3 @@
-import { Info } from "../cards/Info"
 import Container from "../shared/Container"
 import Paragraph from "../shared/Paragraph"
 import Title from "../shared/Title"
